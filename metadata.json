@@ -1,0 +1,5 @@
+{
+  "name": "47c-CacheMaster: Distributed Systems Interactive",
+  "description": "An interactive educational tool visualizing common caching strategies (Cache-Aside, Write-Through, Write-Around, Write-Back) with animations and simulations.",
+  "requestFramePermissions": []
+}
